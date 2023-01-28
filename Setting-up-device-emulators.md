@@ -1,6 +1,6 @@
-# Android
+## Android
 
-## Use with a local `lila` instance
+### Use with a local `lila` instance
 
 Some more steps are required for the android emulator to reach lila.
 
@@ -10,7 +10,7 @@ Some more steps are required for the android emulator to reach lila.
 
 Avoid 10.0.2.x networking as it will confuse CORS. Use `localhost:9663`.
 
-## Troubleshooting
+### Troubleshooting
 
 If Chrome instacrashes, it is likely you need to disable vulkan in emulator settings.
 
