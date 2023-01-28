@@ -1,6 +1,6 @@
 ## Android
 
-### Use with a local `lila` instance
+### Use with a local lila instance
 
 Some more steps are required for the android emulator to reach lila.
 
