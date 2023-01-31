@@ -1,0 +1,23 @@
+## Code generation
+
+This project uses code generation to generate data classes with [freezed](https://pub.dev/packages/freezed) among other things.
+
+## Static analysis
+
+Flutter comes with an `analyze` command to run static analysis. While developing you can run:
+
+```
+$ flutter analyze --watch
+```
+
+It will run analysis continuously, watching the filesystem for changes. It is important to always check for analysis errors.
+
+## Run
+
+Use the `flutter run` command to run on an emulator or device. If you need to change the lichess host (to use a local Lila instance) you can do it like so:
+
+```
+$ flutter run --dart-define=LICHESS_HOST=http://localhost:9663
+```
+
+
