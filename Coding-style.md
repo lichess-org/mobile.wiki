@@ -47,9 +47,11 @@ return [
 
 ## Writing UI code
 
-First check the [functional programming section](Coding-style#functional-programming).
+Here is a list of practical tips when writing widgets. They're a generally coding best practices in flutter, and serve to keep the project consistent.
 
-Here is a list of practical tips when writing widgets. There a generally coding best practices in flutter, and serve to keep the project consistent.
+#### Avoid imperative style
+
+Check the [functional programming section](Coding-style#functional-programming).
 
 #### Avoid writing functions to return widgets
 
@@ -61,7 +63,11 @@ In general it is good to respect these rules:
 
 - don't write a private function (or private class) for a widget that is used only once, just write it directly
 - write a `StatelessWidget` for a reusable widget, even if its scope is limited to a single screen
-- use wisely the trailing comma to make the code more readable. Example:
+
+#### Use the trailing comma
+
+Use wisely the trailing comma to make the code more readable. Example:
+
 ```dart
 // bad, indentation makes it less readable
 [
