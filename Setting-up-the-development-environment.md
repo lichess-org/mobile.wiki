@@ -4,6 +4,6 @@ If you get stuck during the installation process the most suitable place to seek
 
 This project uses Flutter. The best way to get started is to follow [the flutter install guide](https://docs.flutter.dev/get-started/install).
 
-TODO
+This project is meant to run on iOS and Android, so you need to follow the "Platform setup" section of that guide to install the iOS and/or Android platform.
 
-- add setup specific to this repo here
+Note that this project is not meant to be run on web platform.
