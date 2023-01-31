@@ -7,3 +7,8 @@ This project uses Flutter. The best way to get started is to follow [the flutter
 This project is meant to run on iOS and Android, so you need to follow the "Platform setup" section of that guide to install the iOS and/or Android platform.
 
 Note that this project is not meant to be run on web platform.
+
+## Next steps
+
+- You may want to [set up emulator](Setting-up-device-emulators)
+- [running and analysing the project](Running-and-analysing-the-project)
