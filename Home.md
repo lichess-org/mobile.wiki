@@ -1,3 +1,9 @@
 # Welcome to the mobile wiki!
 
+This wiki is primarily aimed at developers making contribution to lichess mobile.
+
 If you see possible improvements to these pages, please be bold and edit.
+
+## Get started
+
+- [Setting up a development environment](Setting-up-the-development-environment)
