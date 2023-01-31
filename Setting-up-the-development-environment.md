@@ -10,5 +10,5 @@ Note that this project is not meant to be run on web platform.
 
 ## Next steps
 
-- You may want to [set up emulator](Setting-up-device-emulators)
+- You may want to [set up emulators](Setting-up-device-emulators)
 - [running and analysing the project](Running-and-analysing-the-project)
