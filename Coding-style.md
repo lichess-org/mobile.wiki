@@ -52,3 +52,37 @@ First check the [functional programming section](Coding-style#functional-program
 Here is a list of practical tips when writing widgets. There a generally coding best practices in flutter, and serve to keep the project consistent.
 
 #### Avoid writing functions to return widgets
+
+Official explanation: https://stackoverflow.com/questions/53234825/what-is-the-difference-between-functions-and-classes-to-create-reusable-widgets
+
+It is ok for private functions that are used only once, and of course for widgets that accepts `builder` as param.
+
+In general it is good to respect these rules:
+
+- don't write a private function (or private class) for a widget that is used only once, just write it directly
+- write a `StatelessWidget` for a reusable widget, even if its scope is limited to a single screen
+- use wisely the trailing comma to make the code more readable. Example:
+```dart
+// bad, indentation makes it less readable
+[
+...
+  SizedBox(
+      width: 30,
+      child: Text(
+        'My Test',
+        style: const TextStyle(color: Colors.red),
+      )),
+]
+
+// better
+[
+...
+  SizedBox(
+    width: 30,
+    child: Text(
+      '${progress.abs()}',
+      style: const TextStyle(color: LichessColors.red),
+    ),
+  ),
+]
+```
