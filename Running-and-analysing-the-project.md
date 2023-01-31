@@ -2,6 +2,18 @@
 
 This project uses code generation to generate data classes with [freezed](https://pub.dev/packages/freezed) among other things.
 
+You need to run it before anything else otherwise the project won't compile:
+
+```
+$ flutter pub run build_runner build
+```
+
+While developing you can use the watch command:
+
+```
+$ flutter pub run build_runner watch
+```
+
 ## Static analysis
 
 Flutter comes with an `analyze` command to run static analysis. While developing you can run:
