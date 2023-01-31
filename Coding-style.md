@@ -44,3 +44,11 @@ return [
     Text(el.name);
 ];
 ```
+
+## Writing UI code
+
+First check the [functional programming section](Coding-style#functional-programming).
+
+Here is a list of practical tips when writing widgets. There a generally coding best practices in flutter, and serve to keep the project consistent.
+
+#### Avoid writing functions to return widgets
