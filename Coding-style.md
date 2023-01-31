@@ -21,4 +21,26 @@ Strong typing is preferred everywhere possible. Prefer using a `Duration` instea
 
 ## Functional programming
 
-In this project functional programming is encouraged over the imperative style.
+In this project functional programming is encouraged over the imperative style. This often goes well with immutability and makes the code more readable, especially when writing UI code.
+
+Don't do:
+```dart
+final List<Widget> widgets = [];
+if (check) {
+  widgets.add(Text('I\'m here if check is true'));
+}
+for (el in myStuff) {
+  widgets.add(Text(el.name));
+}
+return widgets;
+```
+
+Prefer `collection if` and `collection for`:
+```dart
+return [
+  if (check)
+    Text('I\'m here if check is true');
+  for (el in myStuff)
+    Text(el.name);
+];
+```
