@@ -1,0 +1,18 @@
+## Immutability
+
+Immutability is when all fields of an Object are final or late final. They are set exactly once upon construction.
+
+Immutability is required everywhere in the project, except where it makes sense to use it, for performance or other practical reason, in that case mutability must be contained to a function scope and the exposed API must be immutable.
+
+To understand why immutability is important, [riverpod has a good documentation about it](https://docs-v2.riverpod.dev/docs/concepts/why_immutability).
+
+Dart supports immutability with some caveats. The main one is that core collections are *not* immutable.
+
+### Tips
+
+- Use [freezed](https://pub.dev/packages/freezed) to create data classes
+- Never use the mutable API of dart core collection: there's always the possibility to update the collection without mutating it; Example:
+  - use [spread operator](https://dart.dev/guides/language/language-tour#spread-operator) to add elements to a collection
+  - use [skip](https://api.dart.dev/stable/2.19.0/dart-core/Iterable/skip.html) instead of `remove`,
+  - etc.
+- Use [fast_immutable_collections](https://pub.dev/packages/fast_immutable_collections/install)
