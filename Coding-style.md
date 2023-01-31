@@ -49,11 +49,11 @@ return [
 
 Here is a list of practical tips when writing widgets. They're a generally coding best practices in flutter, and serve to keep the project consistent.
 
-#### Avoid imperative style
+### Avoid imperative style
 
 Check the [functional programming section](Coding-style#functional-programming).
 
-#### Avoid writing functions to return widgets
+### Avoid writing functions to return widgets
 
 Official explanation: https://stackoverflow.com/questions/53234825/what-is-the-difference-between-functions-and-classes-to-create-reusable-widgets
 
@@ -64,7 +64,7 @@ In general it is good to respect these rules:
 - don't write a private function (or private class) for a widget that is used only once, just write it directly
 - write a `StatelessWidget` for a reusable widget, even if its scope is limited to a single screen
 
-#### Use the trailing comma
+### Use the trailing comma
 
 Use wisely the trailing comma to make the code more readable. Example:
 
