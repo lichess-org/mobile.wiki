@@ -24,8 +24,6 @@ flutter analyze --watch
 
 It will run analysis continuously, watching the filesystem for changes. It is important to always check for analysis errors.
 
-### DCM
-
 DCM package provides further code analysis. You can run it with
 
 ```
