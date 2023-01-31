@@ -71,7 +71,7 @@ Use wisely the trailing comma to make the code more readable. Example:
 ```dart
 // bad, indentation makes it less readable
 [
-...
+  ...
   SizedBox(
       width: 30,
       child: Text(
@@ -82,7 +82,7 @@ Use wisely the trailing comma to make the code more readable. Example:
 
 // better
 [
-...
+  ...
   SizedBox(
     width: 30,
     child: Text(
