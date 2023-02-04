@@ -10,7 +10,7 @@ Dart supports immutability with some caveats. The main one is that core collecti
 
 - Use [freezed](https://pub.dev/packages/freezed) to create data classes
 - Use [fast_immutable_collections](https://pub.dev/packages/fast_immutable_collections/install)
-- Standard dart code collections (mutable API) is forbidden in public API (no `List`, `Map`, etc. in function signatures) but authorised in local scope
+- Standard dart collections (mutable API) is forbidden in public API (no `List`, `Map`, etc. in function signatures) but authorised in local scope
 
 
 ## Strong typing
