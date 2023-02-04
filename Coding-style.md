@@ -9,11 +9,9 @@ To understand why immutability is important, [riverpod has a good documentation 
 Dart supports immutability with some caveats. The main one is that core collections are *not* immutable.
 
 - Use [freezed](https://pub.dev/packages/freezed) to create data classes
-- Never use the mutable API of dart core collection: there's always the possibility to update the collection without mutating it; Example:
-  - use [spread operator](https://dart.dev/guides/language/language-tour#spread-operator) to add elements to a collection
-  - use [skip](https://api.dart.dev/stable/2.19.0/dart-core/Iterable/skip.html) instead of `remove`,
-  - etc.
 - Use [fast_immutable_collections](https://pub.dev/packages/fast_immutable_collections/install)
+- Standard dart code collections (mutable API) is forbidden in public API (no `List`, `Map`, etc. in function signatures) but authorised in local scope
+
 
 ## Strong typing
 
