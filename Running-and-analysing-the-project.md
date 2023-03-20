@@ -38,4 +38,8 @@ Use the `flutter run` command to run on an emulator or device. If you need to ch
 flutter run --dart-define=LICHESS_HOST=http://localhost:9663
 ```
 
+The app may be run against the live/prod lichess:
 
+```
+flutter run --dart-define=LICHESS_HOST=https://lichess.org
+```
