@@ -11,7 +11,7 @@ flutter pub run build_runner build
 While developing you can use the watch command:
 
 ```
-flutter pub run build_runner watch
+dart run build_runner watch
 ```
 
 ## Static analysis
