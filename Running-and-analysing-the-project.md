@@ -24,22 +24,11 @@ flutter analyze --watch
 
 It will run analysis continuously, watching the filesystem for changes. It is important to always check for analysis errors.
 
-DCM package provides further code analysis. You can run it with
-
-```
-flutter pub run dart_code_metrics:metrics analyze lib
-```
 
 ## Run
 
-Use the `flutter run` command to run on an emulator or device. If you need to change the lichess host (to use a local Lila instance) you can do it like so:
+Use the `flutter run` command to run on an emulator or device. If you need to change the lichess host (to use another Lila host for instance) you can do it like so:
 
 ```
-flutter run --dart-define=LICHESS_HOST=http://localhost:9663
-```
-
-The app may be run against the live/prod lichess:
-
-```
-flutter run --dart-define=LICHESS_HOST=https://lichess.org
+flutter run --dart-define=LICHESS_HOST=http://l.org
 ```
