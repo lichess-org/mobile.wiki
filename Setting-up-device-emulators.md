@@ -5,8 +5,12 @@
 Some more steps are required for the android emulator to reach lila.
 
 1. start the emulator
-2. run `adb reverse tcp:9663 tcp:9663`
-3. run flutter with `flutter run -d '<emulator name>' --dart-define=LICHESS_HOST=http://localhost:9663`
+2. run 
+```
+adb reverse tcp:9663 tcp:9663
+adb reverse tcp:9664 tcp:9664
+```
+3. run flutter with `flutter run -d '<emulator name>'`
 
 Avoid 10.0.2.x networking as it will confuse CORS. Use `localhost:9663`.
 
