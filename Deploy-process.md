@@ -1,4 +1,4 @@
-This page is aimed at member of lichess team who want to release an app version.
+This page is aimed at members of lichess team who want to release an app version.
 
 Release process is in 3 steps:
 
