@@ -27,8 +27,8 @@ It will run analysis continuously, watching the filesystem for changes. It is im
 
 ## Run
 
-Use the `flutter run` command to run on an emulator or device. If you need to change the lichess host (to use another Lila host for instance) you can do it like so:
+Use the `flutter run` command to run on an emulator or device. If you need to change the lichess host you can do it like so (if the name of the host doesn't start with localhost it will use https) :
 
 ```
-flutter run --dart-define=LICHESS_HOST=http://l.org
+flutter run --dart-define=LICHESS_HOST=l.org
 ```
