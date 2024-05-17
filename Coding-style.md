@@ -2,7 +2,7 @@
 
 Immutability is when all fields of an Object are final or late final. They are set exactly once upon construction.
 
-Immutability is required everywhere in the project, except where it makes sense to use it, for performance or other practical reason, in that case mutability must be contained to a function scope and the exposed API must be immutable.
+Immutability is required everywhere in the project, except where it makes no sense to use it, for performance or other practical reason, in that case mutability must be contained to a function scope and the exposed API must be immutable.
 
 To understand why immutability is important, [riverpod has a good documentation about it](https://docs-v2.riverpod.dev/docs/concepts/why_immutability).
 
@@ -15,7 +15,7 @@ Dart supports immutability with some caveats. The main one is that core collecti
 
 ## Strong typing
 
-Strong typing is preferred everywhere possible. Prefer using a `Duration` instead of an `int`, etc.
+Strong typing is preferred wherever possible. Prefer using a `Duration` instead of an `int`, etc.
 
 ## Functional programming
 
@@ -45,7 +45,7 @@ return [
 
 ## Writing UI code
 
-Here is a list of practical tips when writing widgets. They're a generally coding best practices in flutter, and serve to keep the project consistent.
+Here is a list of practical tips when writing widgets. These are generally coding best practices in flutter, and serve to keep the project consistent.
 
 ### Avoid imperative style
 
@@ -55,12 +55,12 @@ Check the [functional programming section](Coding-style#functional-programming).
 
 Official explanation: https://stackoverflow.com/questions/53234825/what-is-the-difference-between-functions-and-classes-to-create-reusable-widgets
 
-It is ok for private functions that are used only once, and of course for widgets that accepts `builder` as param.
+It is OK for private functions that are used only once, and of course for widgets that accepts `builder` as param.
 
 In general it is good to respect these rules:
 
 - don't write a private function (or private class) for a widget that is used only once, just write it directly
-- write a `StatelessWidget` for a reusable widget, even if its scope is limited to a single screen
+- write a `StatelessWidget` for a reusable widget, even if it's scope is limited to a single screen
 
 ### Use the trailing comma
 
